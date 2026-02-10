@@ -1,0 +1,192 @@
+/* RoiCalculator.css */
+
+.roi-calculator-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #c9d1d9;
+    /* Light gray text for dark mode */
+}
+
+.roi-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.roi-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(90deg, #58a6ff, #bc8cff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.roi-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+@media (max-width: 768px) {
+    .roi-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.roi-card {
+    background: rgba(22, 27, 34, 0.8);
+    /* Dark glass background */
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.roi-card h2 {
+    margin-top: 0;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+    color: #f0f6fc;
+}
+
+.roi-card h3 {
+    font-size: 1.1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    color: #8b949e;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Forms */
+.input-group {
+    margin-bottom: 1.25rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: #8b949e;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 6px;
+    border: 1px solid #30363d;
+    background-color: #0d1117;
+    color: #f0f6fc;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    outline: none;
+    border-color: #58a6ff;
+    box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.2);
+}
+
+/* Results */
+.results-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #21262d;
+}
+
+.result-item.highlight {
+    font-weight: 700;
+    font-size: 1.1rem;
+    border-top: 1px solid #30363d;
+    margin-top: 0.5rem;
+    padding-top: 1rem;
+    border-bottom: none;
+}
+
+.result-label {
+    color: #8b949e;
+}
+
+.result-value {
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    color: #f0f6fc;
+}
+
+.result-value.cost {
+    color: #ff7b72;
+}
+
+.result-value.benefit {
+    color: #3fb950;
+}
+
+.result-value.positive {
+    color: #3fb950;
+}
+
+.result-value.negative {
+    color: #ff7b72;
+}
+
+/* Interpretation & Recommendation */
+.interpretation-box,
+.recommendation-box {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border-radius: 8px;
+    background: #0d1117;
+}
+
+.interpretation-text {
+    font-weight: 500;
+    color: #e6edf3;
+    line-height: 1.5;
+}
+
+.tier-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin: 1rem 0;
+    text-transform: uppercase;
+}
+
+.recommendation-box.tier-enterprise .tier-badge {
+    background: rgba(188, 140, 255, 0.2);
+    color: #bc8cff;
+    border: 1px solid rgba(188, 140, 255, 0.4);
+}
+
+.recommendation-box.tier-pro .tier-badge {
+    background: rgba(88, 166, 255, 0.2);
+    color: #58a6ff;
+    border: 1px solid rgba(88, 166, 255, 0.4);
+}
+
+.recommendation-box.tier-basic .tier-badge {
+    background: rgba(125, 133, 144, 0.2);
+    color: #7d8590;
+    border: 1px solid rgba(125, 133, 144, 0.4);
+}
+
+.tier-reason {
+    font-style: italic;
+    color: #8b949e;
+}
